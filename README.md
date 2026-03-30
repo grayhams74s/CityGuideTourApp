@@ -2,12 +2,11 @@
 
 **CityTour** is a SwiftUI application that helps users discover nearby places such as restaurants, cafes, and tourist attractions.  
 
-![airbnb-ezgif com-video-to-gif-converter-2](https://github.com/user-attachments/assets/0552a734-9d72-4dc7-bfa0-5600caa48c9b)
+![done-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/be1974fd-a02e-4709-b1b8-a0073b87693a)
 
 The app uses **CoreLocation** to detect the user’s location and **Google Maps Places API** to fetch nearby locations.
 
-![airbnb-ezgif com-video-to-gif-converter-4](https://github.com/user-attachments/assets/4305cf97-57cf-49d6-8ae4-525fa292c50d)
-
+![done-ezgif com-video-to-gif-converter-2](https://github.com/user-attachments/assets/1ce44a27-3b85-428d-a0d7-8d195b2b5533)
 
 It demonstrates building a **location-based iOS app** using modern SwiftUI architecture and asynchronous networking.
 
@@ -21,6 +20,8 @@ It demonstrates building a **location-based iOS app** using modern SwiftUI archi
 
 ### 🔎 Category Filtering
 Users can filter places using horizontal keyword buttons such as:
+
+![done-ezgif com-video-to-gif-converter-3](https://github.com/user-attachments/assets/03ebfeb5-5a9e-4804-a60d-839d3625af14)
 
 - Restaurants 🍽️
 - Cafes ☕
